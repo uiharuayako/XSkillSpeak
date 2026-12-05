@@ -42,7 +42,7 @@ Both timings cover requests/effects identified as `Action` skills. Ground-target
 
 ## 主题包与 JSON · Theme packs and presets
 
-现成的[中文基础台词包「小队协作」](presets/zh-CN/)包含 28 条 PvE 小队提示，覆盖心关、舞伴、坦克无敌、换坦、团队减伤和战斗复活。
+简中主题「基础台词包 · 玩家原话」收录 13 条可核对的 PvE 小队宏台词。开场搭档、坦克无敌和坦克换仇默认开启，团队减伤和战斗复活可按需启用。已有旧版「小队协作」时，请先停用旧包再导入。[下载、逐条出处与 15 项待补写技能](presets/zh-CN/)
 
 The preset file is versioned JSON with ordered arrays at `roots` and `children`. A theme is a top-level group. A folder may contain more groups and triggers. Enable or disable a theme to switch all its descendants together. The **Import / export** view copies a whole document or one subtree. Import appends copies with fresh IDs. For a full document imported into an empty collection, the imported global options apply. An existing collection keeps its options.
 
