@@ -42,6 +42,8 @@ Both timings cover requests/effects identified as `Action` skills. Ground-target
 
 ## 主题包与 JSON · Theme packs and presets
 
+现成的[中文基础台词包「小队协作」](presets/zh-CN/)包含 28 条 PvE 小队提示，覆盖心关、舞伴、坦克无敌、换坦、团队减伤和战斗复活。
+
 The preset file is versioned JSON with ordered arrays at `roots` and `children`. A theme is a top-level group. A folder may contain more groups and triggers. Enable or disable a theme to switch all its descendants together. The **Import / export** view copies a whole document or one subtree. Import appends copies with fresh IDs. For a full document imported into an empty collection, the imported global options apply. An existing collection keeps its options.
 
 This sample imports an inactive theme with one Paladin trigger. Select your localized skill in the UI to adapt the example.

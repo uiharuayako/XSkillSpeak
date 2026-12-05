@@ -1,0 +1,622 @@
+{
+  "kind": "theme",
+  "name": "基础台词包 · 小队协作",
+  "enabled": true,
+  "children": [
+    {
+      "kind": "group",
+      "name": "开场搭档",
+      "enabled": true,
+      "children": [
+        {
+          "kind": "trigger",
+          "name": "心关",
+          "trigger": {
+            "actionId": 24285,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 心关已连好，队伍栏里带「关心」的就是我照看的队友。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["40"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "闭式舞姿",
+          "trigger": {
+            "actionId": 16006,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 舞伴已选好，带「舞伴」标记的队友，这场一起跳！",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["38"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "坦克无敌",
+      "enabled": true,
+      "children": [
+        {
+          "kind": "trigger",
+          "name": "神圣领域",
+          "trigger": {
+            "actionId": 30,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 神圣领域已开，这轮我来扛，治疗可以先照顾队友。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["19"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "死斗",
+          "trigger": {
+            "actionId": 43,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 死斗已开，我的血量还会掉，结束前请帮我抬血。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["3", "21"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "行尸走肉",
+          "trigger": {
+            "actionId": 3638,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 行尸走肉已开。若触发死而不僵，我会攻击自疗，请看血量补足。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["32"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "超火流星",
+          "trigger": {
+            "actionId": 16152,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 超火流星已开，掉血是技能效果。结束前请帮我抬血。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["37"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "坦克换仇",
+      "enabled": true,
+      "children": [
+        {
+          "kind": "trigger",
+          "name": "挑衅",
+          "trigger": {
+            "actionId": 7533,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 我已挑衅，准备接怪。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["1", "3", "19", "21", "32", "37"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "退避",
+          "trigger": {
+            "actionId": 7537,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 退避已交，我已转出一部分仇恨。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["1", "3", "19", "21", "32", "37"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "团队减伤",
+      "enabled": false,
+      "children": [
+        {
+          "kind": "group",
+          "name": "坦克团减",
+          "enabled": true,
+          "children": [
+            {
+              "kind": "trigger",
+              "name": "圣光幕帘",
+              "trigger": {
+                "actionId": 3540,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 圣光幕帘已开，这一轮有我的群盾。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["19"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "武装戍卫",
+              "trigger": {
+                "actionId": 7385,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 武装戍卫已展开，需要减伤请站我身后。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["19"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "摆脱",
+              "trigger": {
+                "actionId": 7388,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 摆脱已交，这一轮有我的群盾。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["21"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "暗黑布道",
+              "trigger": {
+                "actionId": 16471,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 这一轮我已开暗黑布道。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["32"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "光之心",
+              "trigger": {
+                "actionId": 16160,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 这一轮我已开光之心。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["37"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "name": "远敏轮替",
+          "enabled": true,
+          "children": [
+            {
+              "kind": "trigger",
+              "name": "行吟",
+              "trigger": {
+                "actionId": 7405,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 行吟已开，这轮远敏减伤我来，下轮请接。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["23"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "策动",
+              "trigger": {
+                "actionId": 16889,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 策动已开，这轮远敏减伤我来，下轮请接。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["31"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "防守之桑巴",
+              "trigger": {
+                "actionId": 16012,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 防守之桑巴已开，这轮远敏减伤我来，下轮请接。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["38"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "name": "降低敌方伤害",
+          "enabled": true,
+          "children": [
+            {
+              "kind": "trigger",
+              "name": "雪仇",
+              "trigger": {
+                "actionId": 7535,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 雪仇已交，这轮由我压低敌方伤害。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["1", "3", "19", "21", "32", "37"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "牵制",
+              "trigger": {
+                "actionId": 7549,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 牵制已交，这轮物理伤害有我的减伤。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["2", "4", "20", "22", "29", "30", "34", "39", "41"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "昏乱",
+              "trigger": {
+                "actionId": 7560,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 昏乱已交，这轮魔法伤害有我的减伤。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["7", "25", "26", "27", "35", "36", "42"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "name": "治疗团减",
+          "enabled": true,
+          "children": [
+            {
+              "kind": "trigger",
+              "name": "节制",
+              "trigger": {
+                "actionId": 16536,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 节制已开，这一轮有我的团减。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["24"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "野战治疗阵",
+              "trigger": {
+                "actionId": 188,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 野战治疗阵已放，需要减伤请进阵。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["28"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "命运之轮",
+              "trigger": {
+                "actionId": 3613,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 命运之轮已开，需要减伤请靠近我。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["33"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            },
+            {
+              "kind": "trigger",
+              "name": "整体论",
+              "trigger": {
+                "actionId": 24310,
+                "timing": "confirmed",
+                "channel": "chatEntry",
+                "commands": "/p 整体论已交，这一轮有群盾和减伤。",
+                "conditions": {
+                  "values": {
+                    "job": {
+                      "include": ["40"],
+                      "exclude": []
+                    }
+                  }
+                },
+                "passthrough": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "战斗复活",
+      "enabled": false,
+      "children": [
+        {
+          "kind": "trigger",
+          "name": "复活",
+          "trigger": {
+            "actionId": 125,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 复活已送出，收到提示的队友请看好落点再起身。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["6", "24"],
+                  "exclude": []
+                },
+                "state": {
+                  "include": ["InCombat"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "复生",
+          "trigger": {
+            "actionId": 173,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 复生已送出，收到提示的队友请看好落点再起身。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["26", "27", "28"],
+                  "exclude": []
+                },
+                "state": {
+                  "include": ["InCombat"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "生辰",
+          "trigger": {
+            "actionId": 3603,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 生辰已送出，收到提示的队友请看好落点再起身。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["33"],
+                  "exclude": []
+                },
+                "state": {
+                  "include": ["InCombat"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "复苏",
+          "trigger": {
+            "actionId": 24287,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 复苏已送出，收到提示的队友请看好落点再起身。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["40"],
+                  "exclude": []
+                },
+                "state": {
+                  "include": ["InCombat"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        },
+        {
+          "kind": "trigger",
+          "name": "赤复活",
+          "trigger": {
+            "actionId": 7523,
+            "timing": "confirmed",
+            "channel": "chatEntry",
+            "commands": "/p 赤复活已送出，收到提示的队友请看好落点再起身。",
+            "conditions": {
+              "values": {
+                "job": {
+                  "include": ["35"],
+                  "exclude": []
+                },
+                "state": {
+                  "include": ["InCombat"],
+                  "exclude": []
+                }
+              }
+            },
+            "passthrough": true
+          }
+        }
+      ]
+    }
+  ]
+}
