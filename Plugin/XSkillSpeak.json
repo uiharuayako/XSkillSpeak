@@ -1,0 +1,12 @@
+{
+  "Author": "uiharuayako",
+  "Name": "XSkillSpeak",
+  "InternalName": "XSkillSpeak",
+  "AssemblyVersion": "0.1.0.0",
+  "Description": "Run configured chat commands or native macros when your character uses or attempts selected actions.",
+  "Punchline": "Skill-triggered commands, macros and theme packs.",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "RepoUrl": "https://github.com/uiharuayako/XSkillSpeak",
+  "Tags": ["macro", "chat", "roleplay"]
+}

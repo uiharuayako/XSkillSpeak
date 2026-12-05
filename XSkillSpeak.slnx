@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Checks/">
+    <Project Path="Checks/XSkillSpeak.Checks.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="Core/XSkillSpeak.Core.csproj" />
+  </Folder>
+  <Folder Name="/Mcp/">
+    <Project Path="Mcp/XSkillSpeak.Mcp.csproj" />
+  </Folder>
+  <Folder Name="/Plugin/">
+    <Project Path="Plugin/XSkillSpeak.csproj" />
+  </Folder>
+</Solution>
